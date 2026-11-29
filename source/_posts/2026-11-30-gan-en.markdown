@@ -1,0 +1,13 @@
+---
+layout: post
+title: "感恩"
+date: 2026-11-30 00:10:49 +0800
+author: 丘海东 
+tags: daily
+comments: true
+categories: personal
+published: true
+---
+工作中，还是遇到挺多人帮助我的。  
+比如这次在白水坑英达五金厂，远哥很照顾我。  
+感恩。
